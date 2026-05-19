@@ -12,8 +12,7 @@ This project fetches live weather data from the OpenWeatherMap API every hour, s
 
 ---
 
-# Technologies Used
-git pull origin main --allow-unrelated-histories
+
 ## AWS Services
 - AWS Lambda
 - Amazon DynamoDB
